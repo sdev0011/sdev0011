@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Project card: stream-api-practice-set, 20 Java 21 Stream API problems on a payments dataset, from Easy to Expert, verified by JUnit 5">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#05070d"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fb950"/>
+      <stop offset="0.5" stop-color="#79c0ff"/>
+      <stop offset="1" stop-color="#a371f7"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="900" height="200" rx="14"/></clipPath>
+    <style>
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .shine { animation: shine 6s ease-in-out infinite; }
+      @keyframes shine { 0% { transform: translateX(-300px); } 60%, 100% { transform: translateX(1200px); } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="200" fill="url(#bg)"/>
+    <rect width="900" height="3" fill="url(#edge)"/>
+    <rect class="shine" x="0" y="0" width="120" height="200" fill="#ffffff" fill-opacity="0.03" transform="skewX(-20)"/>
+
+    <g class="mono">
+      <text x="32" y="46" font-size="13" fill="#6e7681">▸ featured repository</text>
+      <text x="32" y="80" font-size="24" font-weight="bold" fill="#e6edf3">stream-api-practice-set</text>
+      <text x="32" y="108" font-size="14" fill="#8b949e">20 Java 21 Stream API problems on a payments dataset,</text>
+      <text x="32" y="128" font-size="14" fill="#8b949e">from filter() to a custom parallel-safe Collector.</text>
+
+      <!-- level chips -->
+      <g font-size="12">
+        <rect x="32" y="148" width="64" height="26" rx="13" fill="#3fb950" fill-opacity="0.15" stroke="#3fb950" stroke-opacity="0.5"/>
+        <text x="64" y="165" text-anchor="middle" fill="#3fb950">Easy</text>
+        <rect x="104" y="148" width="78" height="26" rx="13" fill="#d29922" fill-opacity="0.15" stroke="#d29922" stroke-opacity="0.5"/>
+        <text x="143" y="165" text-anchor="middle" fill="#d29922">Medium</text>
+        <rect x="190" y="148" width="64" height="26" rx="13" fill="#f0883e" fill-opacity="0.15" stroke="#f0883e" stroke-opacity="0.5"/>
+        <text x="222" y="165" text-anchor="middle" fill="#f0883e">Hard</text>
+        <rect x="262" y="148" width="78" height="26" rx="13" fill="#f85149" fill-opacity="0.15" stroke="#f85149" stroke-opacity="0.5"/>
+        <text x="301" y="165" text-anchor="middle" fill="#f85149">Expert</text>
+      </g>
+
+      <!-- stats -->
+      <g text-anchor="middle">
+        <text x="620" y="96" font-size="34" font-weight="bold" fill="#e6edf3">20</text>
+        <text x="620" y="118" font-size="12" fill="#6e7681">problems</text>
+        <text x="720" y="96" font-size="34" font-weight="bold" fill="#e6edf3">4</text>
+        <text x="720" y="118" font-size="12" fill="#6e7681">levels</text>
+        <text x="820" y="96" font-size="34" font-weight="bold" fill="#e6edf3">21</text>
+        <text x="820" y="118" font-size="12" fill="#6e7681">java</text>
+      </g>
+      <text x="868" y="166" text-anchor="end" font-size="12" fill="#3fb950">Java · JUnit 5 · Maven  →</text>
+    </g>
+  </g>
+</svg>
