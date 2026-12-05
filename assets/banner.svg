@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-label="Terminal: whoami prints Satyam, Senior Java Backend Engineer, Payments and Fintech">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#05070d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#2ea043" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2ea043" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#30363d" stroke-width="0.5" stroke-opacity="0.5"/>
+    </pattern>
+    <clipPath id="frame"><rect width="900" height="320" rx="14"/></clipPath>
+    <style>
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .prompt { fill: #3fb950; }
+      .cmd { fill: #e6edf3; }
+      .out { fill: #8b949e; }
+      .hl { fill: #79c0ff; }
+      .acc { fill: #f0883e; }
+      .rain { fill: #3fb950; fill-opacity: 0.10; font-size: 13px; }
+      .type { clip-path: inset(0 100% 0 0); animation: type 1.1s steps(28, end) forwards; }
+      .show { opacity: 0; animation: show 0.01s linear forwards; }
+      .l1 { animation-delay: 0.4s; }
+      .o1 { animation-delay: 1.6s; }
+      .l2 { animation-delay: 2.2s; }
+      .o2 { animation-delay: 3.4s; }
+      .l3 { animation-delay: 4.0s; }
+      .o3 { animation-delay: 5.2s; }
+      .l4 { animation-delay: 5.8s; }
+      .o4 { animation-delay: 7.0s; }
+      .cursor { opacity: 0; animation: show 0.01s linear 7.4s forwards, blink 1s steps(1) 7.4s infinite; }
+      .drift { animation: drift 30s linear infinite; }
+      @keyframes type { to { clip-path: inset(0 0 0 0); } }
+      @keyframes show { to { opacity: 1; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes drift { from { transform: translateY(0); } to { transform: translateY(-160px); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="320" fill="url(#bg)"/>
+    <rect width="900" height="320" fill="url(#grid)"/>
+    <rect width="900" height="320" fill="url(#glow)"/>
+
+    <!-- binary / hex rain on the right -->
+    <g class="mono rain">
+      <g class="drift">
+        <text x="640" y="20">01001010 01000001 01010110</text>
+        <text x="640" y="40">0xCAFEBABE  // class magic</text>
+        <text x="640" y="60">10110100 00101101 11100010</text>
+        <text x="640" y="80">pacs.008  camt.053  pain.001</text>
+        <text x="640" y="100">00111000 01011010 10010110</text>
+        <text x="640" y="120">MT103  MT202  MT940</text>
+        <text x="640" y="140">11010011 01100110 00011101</text>
+        <text x="640" y="160">topic: payments.inbound</text>
+        <text x="640" y="180">01001010 01000001 01010110</text>
+        <text x="640" y="200">0xCAFEBABE  // class magic</text>
+        <text x="640" y="220">10110100 00101101 11100010</text>
+        <text x="640" y="240">pacs.008  camt.053  pain.001</text>
+        <text x="640" y="260">00111000 01011010 10010110</text>
+        <text x="640" y="280">MT103  MT202  MT940</text>
+        <text x="640" y="300">11010011 01100110 00011101</text>
+        <text x="640" y="320">topic: payments.inbound</text>
+        <text x="640" y="340">01001010 01000001 01010110</text>
+        <text x="640" y="360">0xCAFEBABE  // class magic</text>
+        <text x="640" y="380">10110100 00101101 11100010</text>
+        <text x="640" y="400">pacs.008  camt.053  pain.001</text>
+        <text x="640" y="420">00111000 01011010 10010110</text>
+        <text x="640" y="440">MT103  MT202  MT940</text>
+        <text x="640" y="460">11010011 01100110 00011101</text>
+        <text x="640" y="480">topic: payments.inbound</text>
+      </g>
+    </g>
+
+    <!-- terminal window -->
+    <rect x="28" y="26" width="600" height="276" rx="10" fill="#0d1117" fill-opacity="0.92" stroke="#30363d"/>
+    <rect x="28" y="26" width="600" height="30" rx="10" fill="#161b22"/>
+    <rect x="28" y="46" width="600" height="10" fill="#161b22"/>
+    <circle cx="48" cy="41" r="6" fill="#ff5f56"/>
+    <circle cx="68" cy="41" r="6" fill="#ffbd2e"/>
+    <circle cx="88" cy="41" r="6" fill="#27c93f"/>
+    <text x="328" y="45" text-anchor="middle" class="mono out" font-size="12">satyam@payments: ~</text>
+
+    <g class="mono" font-size="15">
+      <text x="48" y="90" class="type l1"><tspan class="prompt">$ </tspan><tspan class="cmd">whoami</tspan></text>
+      <text x="48" y="114" class="show o1"><tspan class="hl">Satyam</tspan><tspan class="out"> · Senior Java Backend Engineer</tspan></text>
+
+      <text x="48" y="148" class="type l2"><tspan class="prompt">$ </tspan><tspan class="cmd">cat domain.txt</tspan></text>
+      <text x="48" y="172" class="show o2 out">payments · SWIFT · ISO 20022 · fintech</text>
+
+      <text x="48" y="206" class="type l3"><tspan class="prompt">$ </tspan><tspan class="cmd">java -version</tspan></text>
+      <text x="48" y="230" class="show o3 out">spring-boot · kafka · hazelcast · k8s</text>
+
+      <text x="48" y="264" class="type l4"><tspan class="prompt">$ </tspan><tspan class="cmd">git log -1 --oneline</tspan></text>
+      <text x="48" y="286" class="show o4"><tspan class="acc">HEAD</tspan><tspan class="out"> learning: LLM apps + multi-agent systems</tspan></text>
+      <rect x="464" y="274" width="9" height="16" fill="#3fb950" class="cursor"/>
+    </g>
+
+    <!-- right-hand tag -->
+    <g class="mono">
+      <rect x="652" y="222" width="232" height="80" rx="8" fill="#05070d" fill-opacity="0.85"/>
+      <text x="868" y="252" text-anchor="end" font-size="26" fill="#e6edf3" font-weight="bold">sdev0011</text>
+      <text x="868" y="274" text-anchor="end" font-size="12" fill="#3fb950">// moving money,</text>
+      <text x="868" y="291" text-anchor="end" font-size="12" fill="#3fb950">// one event at a time</text>
+    </g>
+  </g>
+</svg>
