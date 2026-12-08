@@ -17,7 +17,7 @@ public final class AboutMe {
 
     public static void main(String[] args) {
         var me = Developer.builder()
-                .name("Satyam")
+                .name("Satyadev")
                 .role("Senior Java Backend Engineer")
                 .experience("5+ years")
                 .domain("Payments & Fintech")
