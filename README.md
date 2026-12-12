@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-PROFILE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/satyadev-m/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:sdev30mishra@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950" alt="Email"></a>
   <img src="https://img.shields.io/badge/Java-Spring%20Boot-3fb950?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0d1117" alt="Java and Spring Boot">
   <img src="https://img.shields.io/badge/Domain-Payments-f0883e?style=for-the-badge&labelColor=0d1117" alt="Payments">
 </p>
